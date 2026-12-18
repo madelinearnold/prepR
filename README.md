@@ -1,7 +1,3 @@
----
----
----
-
 # prepR
 
 prepR is an internal R package developed by Madeline Arnold for the UC Berkeley Graduate Division Institutional Research (IR) team. prepR functions help to standardize and automate the preparation of survey responses, metadata, and institutional data for the Graduate Division's data dashboards and comprehensive survey question catalogs.
