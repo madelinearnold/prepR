@@ -162,9 +162,8 @@ summary_df <- joined_data |>
 
 ## General Utilities & QA
 
-|  |  |
-|------------------------------------|------------------------------------|
 | **Function** | **Purpose** |
+|------------------------------------|------------------------------------|
 | `coalesce_join()` / `coalesce_left_join()` | Joins two data frames and coalesces overlapping non-key columns, filling `NA`s in `x` with values from `y`. |
 | `sync_column_schema()` | Ensures a target data frame contains all columns and storage modes of a template data frame, initializing missing columns with `NA`. |
 | `find_similar_values()` | Scans character columns using Jaro-Winkler similarity to flag potential typos or inconsistent casing across unique values. |
